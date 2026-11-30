@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Keshav, a B.Tech student learning cyber security and building for the web.">
+  <title>Keshav | Cyber Security Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="loader">
+    <div class="loader-text">Hi, I'm Keshav</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <div class="cursor"></div>
+  <div class="cursor-blur"></div>
+  <div class="grid"></div>
+  <div class="gradient-1"></div>
+  <div class="gradient-2"></div>
+
+  <header>
+    <nav>
+      <div class="logo">Keshav<span>.</span></div>
+
+      <ul id="menu">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-btn">LET'S TALK</a>
+
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="mini-badge">
+        <span></span>
+        CYBER SECURITY STUDENT
+      </div>
+
+      <h1>
+        CURIOUS<br>
+        <span>DIGITAL</span><br>
+        CREATOR
+      </h1>
+
+      <p>
+        Hi, I'm Keshav, a B.Tech Computer Science student in Bhopal.
+        I practise network analysis, web security testing and threat
+        detection, and I'm looking for an entry-level role in
+        cybersecurity operations.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">See My Work</a>
+        <a href="resume.pdf" class="btn-secondary" download>Download CV</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/keshav05-100" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/keshav-kumar-291a6232b" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://www.instagram.com/__im__keshav_" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="ai-card">
+        <div class="ai-top">
+          <div class="status"><span></span> CURRENTLY LEARNING</div>
+          <div class="window-btns"><div></div><div></div><div></div></div>
+        </div>
+
+        <div class="terminal">
+          <p>&gt; whoami</p>
+          <p>&gt; keshav, B.Tech student</p>
+          <p>&gt; interests: security, hacking (the ethical kind)</p>
+          <p>&gt; also: building things for the web</p>
+
+          <h2>NICE TO MEET YOU</h2>
+
+          <div class="analytics">
+            <div class="box"><h3><i class="fas fa-shield-halved"></i></h3><span>SECURITY</span></div>
+            <div class="box"><h3><i class="fas fa-lightbulb"></i></h3><span>CREATIVITY</span></div>
+            <div class="box"><h3><i class="fas fa-code"></i></h3><span>DEVELOPMENT</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-title">
+      <p>A BIT ABOUT ME</p>
+      <h2>ABOUT ME</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="number">01</div>
+        <h3>I Study</h3>
+        <p>B.Tech in Computer Science at Oriental College of Technology (RGPV), Bhopal.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="number">02</div>
+        <h3>I Practise</h3>
+        <p>I train regularly on Hack The Box and TryHackMe to learn how attacks work and how to spot them.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="number">03</div>
+        <h3>I Keep Learning</h3>
+        <ul>
+          <li>Certified in Cybersecurity (CC), ISC2</li>
+          <li>ADG AI Framework: Defend, EC-Council</li>
+          <li>Java Programming, Coding Thinker</li>
+          <li>7-Day Full Stack Development Workshop, Thron8</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="section-title">
+      <p>WHAT I'M WORKING WITH</p>
+      <h2>SKILLS</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fas fa-network-wired"></i>
+        <h3>Network Analysis</h3>
+        <p>Wireshark, Nmap, Netcat, packet analysis, TCP/IP, DNS, HTTP/HTTPS</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-globe"></i>
+        <h3>Web Security</h3>
+        <p>Burp Suite, Gobuster, Nikto, SQLmap, directory enumeration</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-wifi"></i>
+        <h3>Wireless &amp; Passwords</h3>
+        <p>Aircrack-ng, Hydra, John the Ripper</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-bug"></i>
+        <h3>Testing</h3>
+        <p>Metasploit, vulnerability assessment, password auditing</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-shield-halved"></i>
+        <h3>Frameworks</h3>
+        <p>OWASP Top 10, MITRE ATT&amp;CK</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-terminal"></i>
+        <h3>Languages &amp; OS</h3>
+        <p>Python, Bash, Kali Linux, Linux, Windows</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-title">
+      <p>THINGS I'VE BEEN BUILDING</p>
+      <h2>PROJECTS</h2>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-content">
+          <span>01</span>
+          <h3>Malicious URL Detector</h3>
+          <p>A Python tool that flags phishing URLs using clues like IP addresses, “@” symbols, long links and suspicious words. Mapped to MITRE ATT&amp;CK T1566.</p>
+          <a href="https://github.com/keshav05-100/url-detector" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-content">
+          <span>02</span>
+          <h3>Wi-Fi Security Detection</h3>
+          <p>A script built with Python and Aircrack-ng that checks my own lab network for security issues.</p>
+          <a href="https://github.com/keshav05-100/wifi-security" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-content">
+          <span>03</span>
+          <h3>Hack The Box Practice</h3>
+          <p>Completed Cap, Meow, Fawn, Dancing and Redeemer, covering Telnet, FTP, SMB, Redis and web enumeration.</p>
+          <a href="https://profile.hackthebox.com/profile/019d9f35-c0f5-72e6-b253-a0449cad2d15" target="_blank" rel="noopener">View my profile &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-title">
+      <p>SAY HELLO</p>
+      <h2>LET'S CONNECT</h2>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+      <textarea name="message" placeholder="What would you like to say?" aria-label="Message" required></textarea>
+      <button type="submit">WRITE EMAIL</button>
+      <p class="form-note">This opens your email app. You can also write to
+        <a href="mailto:keshav05kumar@gmail.com">keshav05kumar@gmail.com</a></p>
+    </form>
+  </section>
+
+  <footer>© 2026 Keshav. Built with curiosity.</footer>
+
+  <script>
+    // Custom cursor
+    const cursor = document.querySelector(".cursor");
+    const blur = document.querySelector(".cursor-blur");
+
+    document.addEventListener("mousemove", (e) => {
+      cursor.style.left = e.clientX + "px";
+      cursor.style.top = e.clientY + "px";
+      blur.style.left = e.clientX - 150 + "px";
+      blur.style.top = e.clientY - 150 + "px";
+    });
+
+    // Hide the loading screen
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        const loader = document.querySelector(".loader");
+        loader.style.opacity = "0";
+        loader.style.visibility = "hidden";
+      }, 2000);
+    });
+
+    // Mobile menu
+    const menu = document.querySelector("#menu");
+    const menuBtn = document.querySelector(".menu-btn");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = menu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", isOpen);
+    });
+
+    menu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Open the visitor's email app with the message filled in
+    const form = document.querySelector(".contact-form");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const subject = encodeURIComponent("Hello from " + form.elements["name"].value);
+      const body = encodeURIComponent(form.elements["message"].value);
+      window.location.href =
+        `mailto:keshav05kumar@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+</body>
+</html>
