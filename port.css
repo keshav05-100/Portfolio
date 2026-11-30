@@ -1,4 +1,3 @@
-/* ================= GLOBAL ================= */
 
 *{
   margin:0;
@@ -14,7 +13,6 @@ body{
   overflow-x:hidden;
 }
 
-/* ================= LOADER ================= */
 
 .loader{
   position:fixed;
@@ -61,7 +59,6 @@ body{
   }
 }
 
-/* ================= CURSOR ================= */
 
 .cursor{
   width:20px;
@@ -84,9 +81,6 @@ body{
   pointer-events:none;
   z-index:-1;
 }
-
-/* ================= BACKGROUND ================= */
-
 .grid{
   position:fixed;
   width:100%;
@@ -120,9 +114,6 @@ body{
   bottom:-150px;
   z-index:-4;
 }
-
-/* ================= NAVBAR ================= */
-
 header{
   width:100%;
   position:fixed;
@@ -178,8 +169,6 @@ nav ul a:hover{
   font-weight:600;
   box-shadow:0 0 20px rgba(0,255,238,0.3);
 }
-
-/* ================= HERO ================= */
 
 .hero{
   width:90%;
@@ -287,7 +276,6 @@ nav ul a:hover{
   transform:translateY(-5px);
 }
 
-/* ================= AI CARD ================= */
 
 .hero-right{
   flex:1;
@@ -417,7 +405,6 @@ section{
   font-size:4rem;
 }
 
-/* ================= ABOUT ================= */
 
 .about-grid{
   display:grid;
@@ -456,7 +443,6 @@ section{
   line-height:1.9;
 }
 
-/* ================= SKILLS ================= */
 
 .skills-grid{
   display:grid;
@@ -497,7 +483,6 @@ section{
   color:#00ffee;
 }
 
-/* ================= PROJECTS ================= */
 
 .projects-grid{
   display:grid;
@@ -554,7 +539,6 @@ section{
   line-height:1.8;
 }
 
-/* ================= CONTACT ================= */
 
 .contact-form{
   max-width:750px;
@@ -589,7 +573,6 @@ section{
   cursor:pointer;
 }
 
-/* ================= FOOTER ================= */
 
 footer{
   text-align:center;
@@ -597,7 +580,6 @@ footer{
   color:#8d8d8d;
 }
 
-/* ================= RESPONSIVE ================= */
 
 @media(max-width:1000px){
 
